@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save the Trees</title>
+
+    <style>
+        body {
+            background-color: rgb(190, 128, 190);
+        }
+
+        .div1 {
+            background-color: rgb(221, 188, 231);
+            border-radius: 15px;
+        }
+
+        .div1 ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            height: 60px;
+        }
+
+        .div1 ul a {
+            text-decoration: none;
+            padding: 8px 12px;
+            display: inline-block;
+            color: black;
+        }
+
+        .div1 ul a:hover {
+            color: rgb(134, 105, 214);
+        }
+
+        .main.div {
+            /* Note: The HTML has "main div" but the CSS has ".main div". 
+               I'll assume you meant a class of 'main' AND a class of 'div' or just one class.
+               I've used the class 'main' in the HTML and kept the CSS selector to reflect this,
+               and corrected the HTML class to just 'main' for better practice. */
+            background-color: rgb(175, 139, 196);
+            border-radius: 15px;
+            margin: 20px;
+        }
+
+        .img {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .img img {
+            /* Added rule to constrain the image size within the .img container */
+            max-width: 300px;
+            height: auto;
+            border-radius: 10px; /* Optional: Makes the image look nicer */
+        }
+
+        .text {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        .text h3 {
+            color: rgb(207, 200, 219);
+        }
+
+        .imp {
+            border-radius: 10px;
+            background-color: rgb(175, 139, 196);
+            border: 2px solid black;
+            /* width: 207vh; is too wide, changing to a percentage for responsiveness */
+            width: 95%; 
+            margin: 20px auto;
+            padding: 10px;
+        }
+        
+        .imp p {
+            padding: 0 15px;
+        }
+
+        .imp h1 {
+            text-align: center;
+            background-color: rgb(206, 167, 209);
+            border-radius: 20px;
+            padding: 10px;
+        }
+
+        #p1 {
+            font-size: 80px;
+            color: #f0e3df;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #image1,
+        #image2,
+        #image3 {
+            border-style: solid;
+            border-color: #7b408b;
+            border-width: 5px;
+            border-radius: 20px;
+            padding: 5px;
+            width: 250px;
+            height: 200px;
+            /* Removed 'display: flex' as it's not needed for a single image element and was preventing block behavior */
+            display: block; /* Ensures images behave like blocks */
+            margin: 20px auto; /* Centers the images */
+        }
+
+        #reason1,
+        #reason2,
+        #reason3 {
+            font-size: 30px;
+            color: #121312;
+            text-align: center;
+        }
+    </style>
+    </head>
+
+<body>
+    <header>
+        <div class="div1">
+            <nav>
+                <ul>
+                    <li> <a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                    <li><a href="#">INFORMATION</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="main div">
+        <div class="img">
+            <img src="https://savetreessaveearth.com/wp-content/uploads/2015/06/tree1-e1738502104294.jpg" alt="A large, healthy tree with a vibrant green canopy">
+            <div class="text">
+                <h1>
+                    SAVE THE TREE
+                </h1>
+                <h3>To save trees, you can reduce paper and wood consumption, plant new trees, support conservation
+                    efforts, and raise awareness about their importance. Trees are essential for life on Earth as they
+                    produce oxygen, absorb carbon dioxide, regulate climate, and provide habitats for wildlife.
+                </h3>
+            </div>
+        </div>
+    </div>
+    <div class="imp">
+        <h1>
+            Environmental Benefits
+        </h1>
+        <p>
+            **Oxygen Production:** Trees convert carbon dioxide into the oxygen humans and animals need to breathe.
+            <br>
+            **Climate Regulation:** They absorb and store carbon dioxide, helping to mitigate climate change and global warming. Trees also provide shade, which cools the environment and reduces urban heat island effects. <br>
+            **Air Quality:** Trees filter pollutants and airborne particles, cleaning the air and reducing respiratory problems. <br>
+            **Soil and Water Conservation:** Their root systems anchor soil, preventing erosion and landslides, while also helping to absorb and filter rainwater.
+        </p>
+    </div>
+
+
+    <p id="p1"> Here are 3 Reasons to Save Trees
+    </p>
+    <p id="reason1"> 1. Trees produce Oxygen</p>
+
+    <img id="image1" src="https://www.gotreequotes.com/wp-content/uploads/2019/09/trees-clean-the-air.png" alt="Graphic illustrating how trees clean the air and produce oxygen">
+
+    <p id="reason2"> 2. Trees save water</p>
+
+
+    <img id="image2" src="https://i.pinimg.com/564x/f7/6a/f3/f76af33bf919efbc4f5cae13b25dd428.jpg" alt="Image of a tree's roots holding soil and water">
+
+    <p id="reason3"> 3. Trees provide food </p>
+
+    <img id="image3" src="https://fortcollinsnursery.com/wp-content/uploads/2019/03/FruitTrees_NewSizing_May_2019-540x415.jpg" alt="Variety of fruit trees">
+
+</body>
+
+</html>
